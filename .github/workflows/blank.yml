@@ -2,9 +2,7 @@
 name: Simple Ubuntu Workflow
 
 on:
-  push:
-    branches:
-      - main
+ workflow_dispatch:
 
 jobs:
   my-job:
