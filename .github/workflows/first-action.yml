@@ -1,5 +1,5 @@
 
-name: Simple Ubuntu Workflow
+name: First Ubuntu Workflow
 
 on:
  workflow_dispatch:

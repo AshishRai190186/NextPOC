@@ -1,0 +1,16 @@
+
+name: Second Ubuntu Workflow
+
+on:
+ push:
+
+jobs:
+  my-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: First Echo Step
+        run: echo "Hello from the first step!"
+
+      - name: Second Echo Step
+        run: echo "Hello from the second step!"
