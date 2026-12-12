@@ -3,6 +3,7 @@ name: Second Ubuntu Workflow
 
 on:
  push:
+ workflow_dispatch:
 
 jobs:
   my-job:
