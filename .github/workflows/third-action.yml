@@ -1,0 +1,23 @@
+
+name: Third Ubuntu Workflow
+
+on:
+ push:
+ workflow_dispatch:
+
+jobs:
+  my-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Test html file
+        run: test -f index.html
+
+      - name: Test script file
+        run: test -f script.js
+
+      - name: Test script file code
+        run: node --check script.js
